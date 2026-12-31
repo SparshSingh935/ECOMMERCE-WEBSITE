@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ABESMART | Online Shopping</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="index.html"><span class="brand-icon">S</span> ABESMART</a>
+    <nav class="nav">
+      <a href="#home">Home</a>
+      <a href="#categories">Categories</a>
+      <a href="#products">Products</a>
+      <a href="login.html">Login</a>
+    </nav>
+    <form class="search" action="#products">
+      <input type="search" placeholder="Search products..." aria-label="Search products">
+      <button type="submit">Search</button>
+    </form>
+    <a class="cart-link" href="#cart">🛒 Cart</a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="tagline">WELCOME TO ABESMART</p>
+        <h1>Find your favourites.<br><span>Love every purchase.</span></h1>
+        <p class="hero-text">Discover useful products, everyday essentials and little things that make life better.</p>
+        <a class="button button-primary" href="#products">Explore products →</a>
+      </div>
+      <div class="hero-picture" aria-label="Shopping bags illustration">
+        <div class="circle"></div>
+        <div class="shopping-bag bag-green">S</div>
+        <div class="shopping-bag bag-orange">★</div>
+        <div class="floating-label">SHOP • SMILE • REPEAT</div>
+      </div>
+    </section>
+
+    <section class="section" id="categories">
+      <div class="section-title">
+        <p class="tagline">FIND WHAT YOU NEED</p>
+        <h2>Shop by category</h2>
+      </div>
+      <div class="category-grid">
+        <a class="category-card" href="#electronics"><span>🎧</span><strong>Electronics</strong><small>Gadgets & accessories</small></a>
+        <a class="category-card" href="#fashion"><span>👕</span><strong>Fashion</strong><small>Style for every day</small></a>
+        <a class="category-card" href="#home-products"><span>🏡</span><strong>Home</strong><small>Make it comfortable</small></a>
+        <a class="category-card" href="#lifestyle"><span>🎒</span><strong>Lifestyle</strong><small>Everyday essentials</small></a>
+      </div>
+    </section>
+
+    <section class="section products-section" id="products">
+      <div class="section-title">
+        <p class="tagline">OUR COLLECTION</p>
+        <h2>Popular products</h2>
+        <p class="section-description">A few customer favourites, selected for you.</p>
+      </div>
+      <div class="product-grid">
+        <article class="product-card" id="electronics">
+          <div class="product-image"><span class="product-label">BESTSELLER</span><img src="wireless headphones.webp" alt="Wireless Headphones"></div>
+          <div class="product-details"><p class="category-name">Electronics</p><h3>Wireless Headphones</h3><p class="description">Comfortable sound for your everyday routine.</p><div class="product-bottom"><strong>₹1,499</strong><a href="#cart" class="add-button">Add to cart</a></div></div>
+        </article>
+        <article class="product-card" id="lifestyle">
+          <div class="product-image"><span class="product-label">POPULAR</span><img src="backpack.webp" alt="Everyday Backpack"></div>
+          <div class="product-details"><p class="category-name">Lifestyle</p><h3>Everyday Backpack</h3><p class="description">A practical bag for college and travel.</p><div class="product-bottom"><strong>₹899</strong><a href="#cart" class="add-button">Add to cart</a></div></div>
+        </article>
+        <article class="product-card" id="fashion">
+          <div class="product-image"><span class="product-label">NEW</span><img src="wrist watch.webp" alt="Classic Wrist Watch"></div>
+          <div class="product-details"><p class="category-name">Fashion</p><h3>Classic Wrist Watch</h3><p class="description">A simple accessory for every occasion.</p><div class="product-bottom"><strong>₹1,299</strong><a href="#cart" class="add-button">Add to cart</a></div></div>
+        </article>
+        <article class="product-card" id="home-products">
+          <div class="product-image"><span class="product-label">GREAT VALUE</span><img src="coffeemug.webp" alt="Ceramic Coffee Mug"></div>
+          <div class="product-details"><p class="category-name">Home</p><h3>Ceramic Coffee Mug</h3><p class="description">Enjoy your favourite drink in style.</p><div class="product-bottom"><strong>₹349</strong><a href="#cart" class="add-button">Add to cart</a></div></div>
+        </article>
+        <article class="product-card">
+          <div class="product-image"><span class="product-label">POPULAR</span><img src="desklamp.webp" alt="Smart Desk Lamp"></div>
+          <div class="product-details"><p class="category-name">Home</p><h3>Smart Desk Lamp</h3><p class="description">Brighten up your study or work desk.</p><div class="product-bottom"><strong>₹799</strong><a href="#cart" class="add-button">Add to cart</a></div></div>
+        </article>
+        <article class="product-card">
+          <div class="product-image"><span class="product-label">TRENDING</span><img src="sneakers.jpg" alt="Running Sneakers"></div>
+          <div class="product-details"><p class="category-name">Fashion</p><h3>Running Sneakers</h3><p class="description">Everyday comfort for your busy days.</p><div class="product-bottom"><strong>₹1,799</strong><a href="#cart" class="add-button">Add to cart</a></div></div>
+        </article>
+        <article class="product-card">
+          <div class="product-image"><span class="product-label">BESTSELLER</span><img src="speaker.jpg" alt="Bluetooth Speaker"></div>
+          <div class="product-details"><p class="category-name">Electronics</p><h3>Bluetooth Speaker</h3><p class="description">Bring music to your everyday moments.</p><div class="product-bottom"><strong>₹1,099</strong><a href="#cart" class="add-button">Add to cart</a></div></div>
+        </article>
+        <article class="product-card">
+          <div class="product-image"><span class="product-label">ECO PICK</span><img src="waterbottle.jpg" alt="Travel Water Bottle"></div>
+          <div class="product-details"><p class="category-name">Lifestyle</p><h3>Travel Water Bottle</h3><p class="description">A handy companion for daily hydration.</p><div class="product-bottom"><strong>₹499</strong><a href="#cart" class="add-button">Add to cart</a></div></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="info-strip" id="cart">
+      <div><span>🚚</span><strong>Easy delivery</strong><small>Convenient doorstep delivery</small></div>
+      <div><span>🔒</span><strong>Secure experience</strong><small>A clean and simple shopping design</small></div>
+      <div><span>💬</span><strong>Customer support</strong><small>We are here to help</small></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="#home"><span class="brand-icon">S</span> ABESMART</a>
+    <p>Your everyday marketplace for useful finds.</p>
+    <div class="footer-links"><a href="#home">Home</a><a href="#products">Products</a><a href="login.html">Login</a><a href="mailto:hello@ABESMART.example">Contact us</a></div>
+    <p class="copyright">© 2026 ABESMART. Student web designing project.</p>
+  </footer>
+</body>
+</html>
